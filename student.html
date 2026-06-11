@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>student sign-up form</title>
+</head>
+
+<body>
+    <header>
+        <img src="https://cdn4.vectorstock.com/i/1000x1000/89/43/student-care-logo-template-vector-45778943.jpg"
+            alt="education logo" height="100" />
+    </header>
+    <h2>Welcome To <b>student portal </b></h2>
+    <hr />
+    <br />
+    <h3>Login & signup</h3>
+    <div>
+        <form>
+            Name:<input type="text" placeholder=" enter your Name" size="35" maximumlength="30" />
+            <br><br>
+            password:<input type="password" placeholder=" enter your password" size="35" maxlength="30" />
+            <br><br>
+            Email-id:<input type="email" placeholder=" enter your email" size="35" maxlength="30" />
+            <br><br>
+            <!-- DOB -->
+            DOB:<input type="date" id="birthday" name="birthday" max="2025-12-31" min="2000-01-26">
+            <label for="birthday"></label>
+            <br><br>
+            <!-- radio -->
+            select your department:
+            <input type="radio" name="department" value="cse" id="cse" />
+            <label for="cse">CSE</label>
+            <input type="radio" name="department" value="ece" id="ece" />
+            <label for="ece">ECE</label>
+            <input type="radio" name="department" value="ee" id="ee" />
+            <label for="ee">EE</label>
+            <input type="radio" name="department" value="cse(cyber)" id="cse(cyber)" />
+            <label for="cse(cyber)">CSE(cyber)</label>
+            <br><br>
+            Select  your gender: 
+            <input type="radio" name="gender" value="male" id="male" />
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="female" id="female" />
+            <label for="female">Female</label>
+            <input type="radio" name="gender" value="other" id="other" />
+            <label for="other">Other</label>
+            <!-- drop down selection -->
+             <br><br>
+             <select>
+            <option value="select">select your favourate hoby</option>
+            <option value="Badminton">Badminton</option>
+             <option value="Cricket">Cricket</option>
+             <option value="Chees">Chees</option>
+             <option value="Basket ball">Basketball</option>
+             <option value="Disk-Through">Disk-Through</option></select>
+             <br><br>
+            <!-- CHECK BOX -->
+             <label for="terms">
+             <input type="checkbox" id="terms" required/>
+             I accept all the terms and conditions required
+             </label>
+             <br><br>
+             <input type="submit" name="submit" value="submit">
+             <br><br>
+             <input type="reset" value="reset">
+             <br> 
+
+
+
+        </form>
+    </div>
+</body>
+
+</html>
